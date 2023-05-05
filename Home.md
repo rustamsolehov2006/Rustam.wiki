@@ -1,0 +1,1 @@
+Welcome to the Rustam wiki! I want stay hacker,because this is my dream
